@@ -1,0 +1,4 @@
+Your conversation log:
+You: hey im paul
+AI: Hi Paul! How can I assist you today?
+End of conversation.
